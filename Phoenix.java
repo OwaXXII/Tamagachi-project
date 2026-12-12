@@ -2,7 +2,7 @@ import java.util.Scanner;
 public class Phoenix {
     Scanner input = new Scanner(System.in);
     // Pet Variables
-    private String name;
+    private static String name;
     private int playerDeaths;
     private double hunger;
     private double sanity;
