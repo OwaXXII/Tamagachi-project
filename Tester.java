@@ -27,7 +27,7 @@ public class Tester
                 play = input.nextLine();
                 while(amount < 1 || amount > 100){
                     System.out.println("Type a value between 1-100");
-                    int time = input.nextInt();
+                    amount = input.nextInt();
                     play = input.nextLine();
                 }
                 bird.feed(amount);
@@ -46,14 +46,12 @@ public class Tester
                 System.out.println(bird);
             }
             else if (play.equals("3")){
-                boolean b = true;
                 bird.nothing1();
                 bird.nothing2();
                 System.out.println(name + " is not happy about that..");
                 bird.die();
                 bird.dieComment();
                 bird.end();
-                System.out.println(b);
                 bird.resetH();
                 bird.resetS();
                 System.out.println(bird);

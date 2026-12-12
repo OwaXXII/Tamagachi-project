@@ -1,4 +1,3 @@
-import java.util.Random;
 import java.util.Scanner;
 public class Phoenix {
     Scanner input = new Scanner(System.in);
@@ -130,7 +129,7 @@ public class Phoenix {
             return "You ignored the Phoenix... loser.";
         }
     }
-    public void end(boolean b){
+    public void end(){
         if (hunger <= 0 || sanity <=0){
             System.out.println("Do you wish to try again??");
             System.out.println("1. Yes");
