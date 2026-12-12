@@ -14,6 +14,13 @@ public class Phoenix {
         sanity = 50;
     }
 
+    public Phoenix(String a, int e){
+        this.name = a;
+        playerDeaths = e;
+        hunger = 50;
+        sanity = 50;
+    }
+
     // get
 public double getSanity(){
     return sanity;
