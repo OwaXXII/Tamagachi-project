@@ -39,14 +39,14 @@ public class Phoenix {
     }
     // What owner does to pet
     public double feed(double amount){
-        hunger += amount*5;
+        hunger += amount*15;
         if (hunger >= 100){
             hunger = 100;
         }
         return hunger;
     }
     public double play(double time){
-        sanity += time*5;
+        sanity += time*7;
         if (sanity >= 100){
             sanity = 100;
         }
@@ -57,6 +57,22 @@ public class Phoenix {
     }
     public double nothing2(){
         return hunger-=5;
+    }
+    public double treat(String option){
+        if (option.equals("1")){
+            sanity++;
+            if (sanity >= 100){
+                sanity = 100;
+            }
+            return sanity;
+        }
+        else{
+            hunger+=3;
+            if (hunger >= 100){
+                hunger = 100;
+            }
+            return hunger;
+        }
     }
     // Die
     public int die(){

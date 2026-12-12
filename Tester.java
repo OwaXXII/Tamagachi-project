@@ -9,15 +9,16 @@ public class Tester
         Phoenix bird = new Phoenix(name);
         String play = "";
         System.out.println(bird);
-        while (!play.equals("4")){
+        while (!play.equals("5")){
             System.out.println("What do you want to do?");
             System.out.println("1. Feed pet");
             System.out.println("2. Play with pet");
             System.out.println("3. Nothing");
-            System.out.println("4. Quit");
+            System.out.println("4. Treat");
+            System.out.println("5. Quit");
             play = "";
             play = input.nextLine();
-            while (!play.equals("1") && !play.equals("2") && !play.equals("3") && !play.equals("")){
+            while (!play.equals("1") && !play.equals("2") && !play.equals("3") && !play.equals("4") && !play.equals("")){
                 System.out.println("Type a valid response.");
                 play = input.nextLine();
             }
@@ -54,6 +55,16 @@ public class Tester
                 bird.end();
                 bird.resetH();
                 bird.resetS();
+                System.out.println(bird);
+            }
+            else if (play.equals("4")){
+                System.out.println("1 or 2");
+                String op = input.nextLine();
+                while (!op.equals("1") && !op.equals("2")){
+                    System.out.println("Type '1' or '2'");
+                    op = input.nextLine();
+                }
+                bird.treat(op);
                 System.out.println(bird);
             }
         }
