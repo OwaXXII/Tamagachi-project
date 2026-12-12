@@ -13,6 +13,20 @@ public class Phoenix {
         hunger = 50;
         sanity = 50;
     }
+
+    // get
+public double getSanity(){
+    return sanity;
+}
+public double getHunger(){
+    return hunger;
+}
+public int getDeaths(){
+    return playerDeaths;
+}
+public String getName(){
+    return name;
+}
     
     // Printable Stats
     public String toString(){
